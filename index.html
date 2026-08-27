@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Tabela de Scope</h1>
+    <table>
+        <tr>
+            <th rowspan="2" colspan="2">Tabela de vendas</th>
+            <th colspan="3" scope="colgroupx">Quantidade vendida</th>
+        </tr>
+        <tr>
+            
+            <th>Francisco Beltrão</th>
+            <th>Dois vizinhos</th>
+            <th>Pato Branco</th>
+        </tr>
+        <tr>
+            <th rowspan="3" scope="rowgroup">Produtos</th>
+            <th scope="row">Teclados</th>
+            <td scope="row">81</td>
+            <td scope="row">72</td>
+            <td scope="row">49</td>
+        </tr>
+        <tr>
+            <th>Mouses</th>
+            <td>93</td>
+            <td>14</td>
+            <td>59</td>
+        </tr>
+        <tr>
+            <th>MousePad</th>
+            <td>13</td>
+            <td>49</td>
+            <td>95</td>
+        </tr>
+    </table>
+    <br><br><h1>Tabela com Id e Headers</h1><br>
+    <table>
+        <tr>
+            <th rowspan="2" colspan="2">Tabela de vendas</th>
+            <th colspan="3">Quantidade vendida</th>
+        </tr>
+    </table>
+</body>
+</html>
